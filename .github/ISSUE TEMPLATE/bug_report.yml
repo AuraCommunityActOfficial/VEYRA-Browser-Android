@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a reproducible problem in VEYRA Browser.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include passwords, tokens, private browsing history, or personal data."
+  - type: input
+    id: version
+    attributes:
+      label: App version / commit
+      placeholder: "Not yet released / commit SHA"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs or screenshots
+      description: Remove URLs with private query parameters, account details, and tokens.
+    validations:
+      required: false
+      
