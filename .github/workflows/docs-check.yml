@@ -1,0 +1,26 @@
+name: Documentation checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  markdown:
+    name: Check documentation files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required project documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in README.md LICENSE.md CONTRIBUTING.md SECURITY.md ROADMAP.md; do
+            test -s "$file" || { echo "Missing or empty: $file"; exit 1; }
+          done
+          echo "Required documentation files are present."
+          
