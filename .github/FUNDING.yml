@@ -1,1 +1,6 @@
-# Add funding links only if the project establishes official funding channels.
+# VEYRA Browser Funding Configuration
+
+github: YOUR_GITHUB_SPONSORS_USERNAME
+
+custom:
+  - "Support VEYRA Browser https://rzp.io/rzp/Veyra-browser"# Add funding links only if the project establishes official funding channels.
