@@ -1,4 +1,4 @@
-# VEYRA Browser for Android
+# VEYRA Browser - Fast, Smart & Private
 
 **A privacy-focused Android browser by Aura Community ACT.**
 
