@@ -1,7 +1,7 @@
 ## Summary
-Describe the change and the user problem it solves.
+Describe the change and the problem it solves.
 
-## Type of change
+## Change type
 - [ ] Bug fix
 - [ ] Feature
 - [ ] Documentation
@@ -10,12 +10,15 @@ Describe the change and the user problem it solves.
 
 ## Validation
 - [ ] Tests added or updated
-- [ ] Build and tests pass (or explain why they could not be run)
-- [ ] UI checked on a device/emulator where relevant
-- [ ] Accessibility reviewed where relevant
+- [ ] Relevant tests pass
+- [ ] UI screenshots attached where useful
+- [ ] Documentation updated
 
-## Security and privacy
-Describe permission, data collection, browsing-data, download, or credential implications. Write "None" if not applicable.
+## Security and privacy review
+- [ ] No secrets or credentials added
+- [ ] Permissions and data flows reviewed
+- [ ] Logs do not expose sensitive information
 
-## Screenshots / recordings
-Add evidence for UI changes where useful.
+## Checklist
+- [ ] Change is focused and documented
+- [ ] Breaking changes are described
