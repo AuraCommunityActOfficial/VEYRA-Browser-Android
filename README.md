@@ -1,71 +1,52 @@
-# VEYRA Browser - Fast, Smart & Private
+# VEYRA Browser
 
-**A privacy-focused Android browser by Aura Community ACT.**
+**Fast. Smart. Private.**  
+An Android browser project by **Aura Community ACT**.
 
-VEYRA aims to combine a clean browsing experience, practical privacy controls, dependable downloads, and modern web compatibility.
+VEYRA aims to combine modern web compatibility, a focused browsing experience, practical privacy controls, and dependable download handling.
 
-> **Status:** Documentation and project-planning scaffold. Features described here are planned unless explicitly marked implemented in the source code.
+> **Project status:** This repository snapshot is documentation-first. Feature descriptions and architecture notes are plans unless verified in source code and a published release. Do not treat this documentation as proof that a feature is already shipped.
 
-## Project goals
-- Build an intuitive Android browser using Kotlin, Jetpack Compose, and Mozilla GeckoView.
-- Provide tabs, private browsing, bookmarks, history, shortcuts, and real website favicons.
-- Make privacy controls transparent and user-controlled.
-- Provide a download manager with progress, notifications, and safe file handling.
-- Integrate WebAuthn/passkeys with robust lifecycle and error handling.
+## Project information
+- Product: VEYRA Browser
+- Platform: Android
+- Publisher: Aura Community ACT
+- Website: https://veyra.auracommunityact.me/
+- Repository: https://github.com/AuraCommunityActOfficial/VEYRA-Browser-Android
 
-## Planned technology
-| Area | Planned choice |
-|---|---|
-| Language | Kotlin |
-| UI | Jetpack Compose, Material 3 |
-| Browser engine | Mozilla GeckoView |
-| Build | Gradle / Android Gradle Plugin |
-| Async | Kotlin Coroutines and Flow |
-| Preferences | DataStore |
-| Local data | Room |
-| Credentials | Android Credential Manager / WebAuthn integration |
-| CI | GitHub Actions |
+## Documentation
+- [Documentation index](docs/README.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Features](docs/FEATURES.md)
+- [Build guide](docs/BUILD_GUIDE.md)
+- [Testing](docs/TESTING.md)
+- [Release guide](docs/RELEASE.md)
+- [Security model](docs/SECURITY_MODEL.md)
+- [Privacy data map](docs/PRIVACY_DATA_MAP.md)
+- [FAQ](docs/FAQ.md)
+- [Roadmap](ROADMAP.md)
+- [Changelog](CHANGELOG.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
 
-Dependency versions, SDK levels, and JDK requirements must be pinned when the Android app module is added.
+GitHub Wiki-ready pages are included in the `wiki/` directory. Publish them to the repository's separate Wiki when ready.
 
-## Planned features
-- Search/address bar, home screen, shortcuts, recently visited sites.
-- Real favicons and website titles.
-- Tab management and private sessions.
-- Bookmarks, history, themes, and settings.
-- Content blocking and privacy controls.
-- Download manager with progress, Android notifications, cancellation, and supported resume behavior.
-- APK hand-off to Android's system package installer.
-- Passkey/WebAuthn support and graceful error handling.
+## Technology direction
+The documented Android direction includes Kotlin and Mozilla GeckoView. Confirm actual dependencies, versions, SDK levels, and build requirements against the Android source and Gradle configuration when present.
 
-See [ROADMAP.md](ROADMAP.md) and the [engineering documentation](docs/).
+## Product principles
+- Treat remote web content and downloaded files as untrusted.
+- Request permissions only when a user-visible feature needs them.
+- Keep private browsing limitations transparent.
+- Never silently change Android device-wide settings.
+- Never bypass Android's package installer or security confirmations.
+- Keep API secrets and signing credentials out of source control.
 
 ## Repository status
-This initial package contains project documentation and GitHub collaboration templates. It does **not** contain a functioning Android app, Gradle wrapper, or release APK yet.
-
-## Getting started
-When the Android source is added:
-1. Install Android Studio and the JDK required by the Gradle configuration.
-2. Clone this repository and open its root in Android Studio.
-3. Allow Gradle sync to finish.
-4. Build and run on an emulator or Android device.
-
-See [docs/BUILD_GUIDE.md](docs/BUILD_GUIDE.md) for the planned build setup.
-
-## Privacy principles
-- Request only permissions needed for a user-visible feature.
-- Explain privacy-sensitive behavior before enabling it.
-- Never silently change Android's device-wide Private DNS setting.
-- Never bypass Android's APK installation confirmation.
-- Never store passkey private keys or plaintext passwords in app preferences.
+The repository snapshot reviewed for this documentation does not contain a verified, buildable Android application module or Gradle wrapper. See [Build Guide](docs/BUILD_GUIDE.md).
 
 ## Contributing
-Read [CONTRIBUTING.md](CONTRIBUTING.md), follow the Code of Conduct, and use the issue/PR templates.
-
-## Links
-- Organization: https://github.com/AuraCommunityACTOfficial
-- Website: https://veyra.auracommunityact.me/
-- Android repository: https://github.com/AuraCommunityACTOfficial/VEYRA-Browser-Android
+Read [CONTRIBUTING.md](CONTRIBUTING.md), follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), and use the issue and pull-request templates in `.github/`.
 
 ## License
-This project is designated **proprietary**. See [LICENSE.md](LICENSE.md).
+The repository includes a proprietary license notice. Review [LICENSE.md](LICENSE.md) before reusing project material. Third-party components remain subject to their own licenses.
