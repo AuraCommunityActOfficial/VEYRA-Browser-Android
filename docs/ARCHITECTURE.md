@@ -1,41 +1,46 @@
-# Architecture
+# Architecture Overview
+
+**Status: Proposed architecture.** Confirm each component against the Android source before treating it as implemented.
+
+## Product boundary
+VEYRA is an Android browser. It coordinates web content rendering, user-facing browsing controls, local browser data, Android platform capabilities, and optional remote services.
 
 ## Proposed layers
+1. **Presentation:** Android UI, navigation, address/search input, tabs, settings, dialogs, accessibility.
+2. **Application/domain:** browser commands, tab/session coordination, download orchestration, bookmark/history use cases.
+3. **Browser engine adapter:** GeckoView integration, engine lifecycle, navigation callbacks, permissions, session configuration.
+4. **Data:** local persistence for bookmarks, history, preferences, and explicitly retained browser data.
+5. **Platform integration:** Android notifications, storage, package installer hand-off, credential APIs, lifecycle.
+6. **Remote integrations:** authentication, payment, or other APIs only where enabled and documented.
 
-- **Presentation:** Jetpack Compose screens, reusable components, navigation, and UI state.
-- **Domain:** browser actions and use cases such as open URL, create tab, bookmark page, and enqueue download.
-- **Browser engine:** GeckoView session and runtime integration, navigation delegates, permission delegates, and web content lifecycle.
-- **Data:** repositories backed by Room and DataStore where appropriate.
-- **Platform:** Android notifications, DownloadManager or a carefully managed downloader, package-installer hand-off, Credential Manager, and intents.
+## Core boundaries
+- UI code should not own long-lived engine resources.
+- Engine callbacks should be translated into stable application state.
+- Tab identity and engine session identity must remain associated.
+- Private sessions need a deliberate isolation and cleanup policy.
+- Privileged service credentials must never be embedded in the APK.
+- Failure of an optional remote service should not break ordinary browsing.
 
-## Key boundaries
-- Compose UI should not directly own GeckoView internals.
-- Browser sessions should be scoped and disposed with explicit lifecycle rules.
-- Private sessions must not write normal browsing history or persistent cookies.
-- Downloads should be modeled independently of a screen so they can continue when UI is backgrounded.
-- Secrets and authentication material must not be stored in ordinary preferences.
+## Data ownership principles
+| Data | Expected owner | Policy |
+|---|---|---|
+| Tabs and navigation state | Session coordinator | Restore according to user settings |
+| Bookmarks | Local data layer | User-controlled persistence and deletion |
+| History | Local data layer | Clear-history controls; exclude private activity |
+| Site permissions | Engine/platform adapter | Per-origin controls and revocation |
+| Downloads | Download manager/platform storage | Disclose destination and retention |
+| Auth tokens | Approved credential storage | Never log plaintext tokens |
+| Payment entitlements | Verified backend | Never trust client-only flags |
 
-## Suggested package structure
-\`\`\`text
-app/src/main/java/<package>/
-  app/
-  core/
-    common/
-    database/
-    network/
-    design/
-  feature/
-    home/
-    browser/
-    tabs/
-    bookmarks/
-    history/
-    downloads/
-    settings/
-    privacy/
-  domain/
-  data/
-  platform/
-\`\`\`
+## Navigation lifecycle
+1. User enters a URL or search query.
+2. Input is normalized and validated.
+3. The destination is resolved.
+4. The active engine session loads the destination.
+5. Progress, title, URL, security state, and errors update the UI.
+6. Navigation state is persisted only according to retention settings.
 
-This is a proposed structure; adapt it to actual module boundaries once implementation begins.
+## Failure handling
+Handle network errors, invalid URLs, engine failures, process recreation, permission denial, download failures, credential cancellation, and unavailable backend services explicitly.
+
+Record major design choices as decision records with context, decision, alternatives, and consequences.

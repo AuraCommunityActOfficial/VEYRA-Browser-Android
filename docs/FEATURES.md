@@ -1,35 +1,39 @@
-# Feature Requirements
+# Feature Catalogue
 
-All items below are planned requirements until implemented and tested.
+This catalogue describes intended scope, not guaranteed availability in a current build.
 
-## Home and navigation
-- Search/address field accepts URLs and search terms.
-- Show loading, offline, invalid URL, and page error states.
-- Shortcuts show real site icons and readable labels.
-- Recently visited items show title, domain, and favicon.
-- Favicon updates when site metadata changes and uses a safe fallback when unavailable.
+## Core browsing
+| Capability | Target behavior | Status |
+|---|---|---|
+| Address/search bar | Open URLs and submit searches | Planned / verify source |
+| GeckoView engine | Render web content on Android | Planned / verify source |
+| Tabs | Create, switch, and close tabs | Planned / verify source |
+| Home page | Shortcuts and recently visited sites | Planned / verify source |
+| Favicons | Per-site icons with fallback | Planned / verify source |
+| Bookmarks | Save, open, edit, and remove pages | Planned / verify source |
+| History | Review and clear regular history | Planned / verify source |
+| Private browsing | Separate private session and retention | Planned / verify source |
 
-## Tabs
-- Create, switch, close, and restore tabs.
-- Display tab count and page identity.
-- Define private-tab isolation and clear visual distinction.
-
-## Bookmarks and history
-- Add, edit, remove, and open bookmarks.
-- Search and clear history.
-- Private sessions must not enter normal history.
-
-## Privacy and site controls
-- Explain tracker/content blocking scope and limitations.
-- Provide global and per-site controls where technically supported.
-- Request camera, microphone, location, and notification access only when a website feature needs them.
+## Privacy and safety
+- Clear browsing data using understandable controls.
+- Request website permissions only when needed.
+- Provide per-site permission controls.
+- Disclose content-blocking filter sources and update behavior.
+- Do not describe private browsing as anonymity.
+- Never silently change Android device-wide Private DNS settings.
 
 ## Downloads
-- Show item name, source host, progress, state, and destination.
-- Support pause/resume only when technically supported by the server and downloader.
-- Provide cancel, retry, open, share, and delete actions.
-- APK installation must launch Android's system package installer and require user confirmation.
+- Display queued, active, completed, and failed downloads.
+- Show progress and allow cancellation where supported.
+- Resume only when server and platform behavior support it.
+- Validate destination paths and handle duplicate filenames safely.
+- Hand APK files to Android's installer; do not bypass confirmation or security checks.
 
-## Passkeys
-- Support WebAuthn flows through supported Android/browser APIs.
-- Handle cancellation, missing providers, unsupported requests, process recreation, and activity lifecycle changes without crashing.
+## Accounts and passkeys
+- Distinguish browser account sign-in from website sign-in.
+- Use supported Android credential APIs and WebAuthn flows.
+- Handle cancellation, timeouts, and unavailable authenticators.
+- Do not store passkey private keys in application preferences.
+
+## Premium services
+If subscriptions or payments are offered, disclose pricing, renewal, cancellation, and entitlement rules. Payment verification must occur on a trusted backend.
