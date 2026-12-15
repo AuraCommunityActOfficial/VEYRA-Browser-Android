@@ -1,20 +1,20 @@
 # Security Policy
 
 ## Reporting a vulnerability
-Please do not publish exploitable vulnerability details in a public issue.
+Do not publish exploitable vulnerability details in a public issue. Report suspected vulnerabilities privately to Aura Community ACT through an official organization contact channel.
 
-Report suspected security vulnerabilities privately to the Aura Community ACT maintainers through an official organization contact channel. Include:
+Include:
 - A concise description and affected component/version.
-- Reproduction steps or a proof of concept that does not access other people's data.
-- Potential impact and any suggested mitigation.
+- Reproduction steps or a safe proof of concept.
+- Potential impact and suggested mitigation.
 
-Do not include real user credentials, session cookies, private browsing history, or personal data.
+Do not include real credentials, session cookies, private browsing history, or personal data.
 
 ## Scope
-Examples include unsafe WebView/GeckoView configuration, permission misuse, insecure downloads, path traversal, WebAuthn credential handling, data leakage, and dependency vulnerabilities.
+Examples include unsafe browser-engine configuration, permission misuse, insecure downloads, path traversal, WebAuthn handling, data leakage, and dependency vulnerabilities.
 
 ## Response
-The maintainers will acknowledge reports when possible, investigate, and coordinate a fix and disclosure timeline. Do not assume a report is resolved until a maintainer confirms it.
+Maintainers will acknowledge reports when possible, investigate, and coordinate a fix and disclosure timeline.
 
 ## Supported versions
-No public stable release is defined yet. Version support will be documented when releases begin.
+No stable supported-version policy is asserted yet. This section should be updated when public releases begin.

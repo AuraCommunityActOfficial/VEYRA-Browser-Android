@@ -2,9 +2,10 @@
 
 All notable project changes will be documented here.
 
-The project has not published a stable Android release yet.
-
 ## Unreleased
-- Created the initial repository documentation scaffold.
-- Added project overview, architecture, feature, security, and build-planning documents.
+- Prepared a complete documentation package for VEYRA Browser.
+- Added user-facing Wiki pages and developer documentation.
+- Added security, privacy, build, testing, and release guidance.
 - Added GitHub issue and pull-request templates.
+
+No stable Android release is asserted by this documentation package.

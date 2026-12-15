@@ -6,9 +6,9 @@ The source code, documentation, designs, branding, and other materials in this r
 
 No license or permission is granted to use, copy, modify, merge, publish, distribute, sublicense, sell, or create derivative works from this project without prior written permission from Aura Community ACT.
 
-You may view this repository on GitHub. Viewing does not grant any additional rights.
+Viewing the repository does not grant additional rights.
 
-Third-party libraries and assets remain subject to their respective licenses. Their notices and license texts must be included when those dependencies are added.
+Third-party libraries and assets remain subject to their respective licenses. Their notices and license texts must be included when dependencies are added.
 
 For licensing enquiries, contact Aura Community ACT through its official organization channels.
 

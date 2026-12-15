@@ -1,18 +1,19 @@
 # Code of Conduct
 
-We want VEYRA's project spaces to be welcoming, respectful, and constructive.
+## Our commitment
+Aura Community ACT aims to make participation in the VEYRA Browser project respectful, constructive, and welcoming.
 
 ## Expected behavior
 - Be respectful and considerate.
-- Give and accept actionable feedback professionally.
-- Focus on ideas and evidence, not personal attacks.
-- Respect privacy and do not publish another person's private information.
-- Keep discussions relevant and inclusive.
+- Give constructive technical feedback.
+- Respect privacy; do not publish another person's personal information.
+- Focus criticism on ideas and code, not individuals.
 
 ## Unacceptable behavior
-Harassment, threats, discrimination, doxxing, deliberate intimidation, abusive language, and persistent disruptive conduct are not acceptable.
+Harassment, threats, discrimination, doxxing, intimidation, targeted abuse, and deliberate disruption are not acceptable.
 
 ## Reporting
-Report conduct concerns privately to the project maintainers through the Aura Community ACT organization contact channels. Include relevant links and context. Maintainers will review reports fairly and may remove content or restrict participation.
+Report conduct concerns privately to the project maintainers through an official Aura Community ACT contact channel. Include relevant context without unnecessary personal data.
 
-This policy applies to project repositories, issues, pull requests, and official project discussion spaces.
+## Enforcement
+Maintainers may remove harmful content, issue warnings, restrict participation, or remove access when necessary. Actions should be proportionate and communicated where appropriate.

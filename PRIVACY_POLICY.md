@@ -1,35 +1,35 @@
 # VEYRA Browser — Privacy Policy Draft
 
-**Status:** Draft template. This policy must be reviewed and completed against the actual app behavior before public release.
+**Status: Draft.** This document must be completed against the actual released app, SDK inventory, backend, and network behavior before publication.
 
 ## 1. Scope
-This draft describes privacy principles for VEYRA Browser for Android, developed by Aura Community ACT. The final policy must identify the legal publisher, contact details, effective date, and every data flow used by the released app.
+This draft concerns VEYRA Browser for Android, developed by Aura Community ACT. Add the responsible legal publisher, contact details, and effective date before release.
 
 ## 2. Browsing data
-A browser necessarily processes information such as visited URLs, page content, cookies, cache, downloads, and site permissions to provide browsing functionality. The final implementation must explain which information remains on-device, what is synchronized (if any), and what is transmitted to service providers.
+A browser processes information such as visited URLs, page content, cookies, cache, downloads, and site permissions. The final policy must explain what remains on-device, what is synchronized, and what is transmitted to providers.
 
 ## 3. Search and external websites
-When a user submits a search or opens a website, the query or request is sent to the selected search provider or destination website. Those providers apply their own privacy policies.
+Search queries and website requests are sent to the selected search provider or destination website. Those providers apply their own privacy policies.
 
 ## 4. Downloads
-Downloaded files are handled according to Android storage rules and the user's selected destination. The app should not upload downloaded content unless a clearly disclosed user-requested feature requires it.
+Downloaded files are handled according to Android storage rules and the user's selected destination. Do not upload downloaded content unless a clearly disclosed user-requested feature requires it.
 
 ## 5. Diagnostics and analytics
-No analytics, advertising SDK, crash-reporting service, or telemetry provider should be assumed. Any such service must be documented here before release, including data collected, purpose, retention, and opt-out controls where applicable.
+Do not assume analytics, advertising SDKs, crash reporting, or telemetry are absent or present without inspecting the shipped build. Document every service, data category, purpose, retention, and available controls.
 
 ## 6. Permissions
-Permissions must be requested only when needed and explained in context. Camera, microphone, location, notifications, and file access may be used only for supported user-requested features.
+Request permissions only when needed and explain them in context. Document camera, microphone, location, notifications, and file access only if used by the shipped app.
 
 ## 7. Private browsing
-The final policy must clearly describe what private mode does and does not retain. Private mode cannot hide activity from websites, network operators, employers, schools, or internet service providers.
+Explain exactly what private mode does and does not retain. Private mode cannot hide activity from websites, network operators, employers, schools, DNS resolvers, or internet service providers.
 
 ## 8. Children's privacy
-The final publisher must specify the intended age group and comply with applicable laws. Do not collect children's personal data without an appropriate legal basis and required safeguards.
+Specify the intended audience and comply with applicable laws and platform requirements. Do not collect children's personal data without an appropriate legal basis and safeguards.
 
-## 9. Security and retention
-The project aims to minimize collection and protect data handled by the app. The final policy must state actual retention and deletion behavior.
+## 9. Security, retention, and deletion
+State actual storage, retention, deletion, account-deletion, and backup behavior.
 
 ## 10. Changes and contact
-Publish an effective date, change history, and a monitored privacy contact before release.
+Publish an effective date, change history, and monitored privacy contact.
 
-**Release blocker:** Replace this draft with a complete, legally reviewed policy that matches the shipped app and its third-party SDKs.
+**Release blocker:** Replace this draft with a complete policy that matches the shipped app and its third-party SDKs.
