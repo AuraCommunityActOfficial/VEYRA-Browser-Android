@@ -1,0 +1,8 @@
+
+name = "veyra-webmaster-api"
+main = "backend/veyra-webmaster-worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+FIREBASE_PROJECT_ID = "gen-lang-client-0843144820"
+FIRESTORE_DATABASE_ID = "ai-studio-android-aurabrow-b7d83bda-7e73-4aac-9987-647730580bf6"
